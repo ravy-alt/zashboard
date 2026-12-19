@@ -2,7 +2,7 @@ name: Build and release fork
 
 on:
   push:
-    branches: [codex/sing-box-support]
+    branches: [codex/sing-box-support, codex/sing-box-v3.30.0]
   workflow_dispatch:
 
 permissions:

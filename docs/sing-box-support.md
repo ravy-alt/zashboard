@@ -33,7 +33,7 @@ dashboard upgrade likewise depend on the corresponding core configuration.
 ## Releases and installation
 
 The **Build and release fork** workflow runs on pushes to
-`codex/sing-box-support` and supports manual dispatch. It runs type checking,
+`codex/sing-box-v3.30.0` and `codex/sing-box-support` and supports manual dispatch. It runs type checking,
 IPv6 unit/browser tests and sing-box browser regression tests, then builds all
 seven upstream font variants. Each archive contains `dist/index.html`, assets
 and the license, matching sing-box's ZIP extraction layout.
